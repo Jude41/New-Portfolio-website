@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Jude's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.ico">
+</head>
+<body>
+
+            <!-- Header section -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">CyberDev</h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        </nav>
+    </header>
+
+            <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Hi, I'm a <span class="typing"></span></h1>
+            <p>Building digital experiences that merge creativity with technology.</p>
+            <button>Let's Connect</button>
+        </div>
+        <div class="hero-image">
+            <img src="images/profile Image_1.png" alt="profile">
+        </div>
+    </section>
+
+            <!-- Skills section  -->
+    <section class="skills" id="skills">
+        <h2>Technical Expertise</h2>
+        <div class="cards">
+
+            <div class="card">
+                <h3>&lt;/&gt;</h3>
+                <p>Frontend Development<br>HTML, CSS, JS, React</p>
+            </div>
+
+            <div class="card">
+                <h3>⚙️</h3>
+                <p>Backend Development<br>Node.js, Express</p>
+            </div>
+
+            <div class="card">
+                <h3>✏️</h3>
+                <p>UI/UX Design<br>Figma, Adobe XD</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project section -->
+<section id="projects" class="projects reveal">
+  <h2>My Projects</h2>
+
+  <div class="project-grid">
+
+    <!-- PROJECT CARD -->
+
+    <div class="project-card" onclick="openModal('Fintech App', 'A full investment platform with dashboard and withdrawals.', 'https://i.ibb.co/4pDNDk1/avatar.png')">
+      <img src="https://i.ibb.co/4pDNDk1/avatar.png">
+      <div class="overlay">
+        <h3>Fintech App</h3>
+      </div>
+    </div>
+
+    <div class="project-card" onclick="openModal('E-commerce Website', 'A full-stack shopping platform with cart & payments.', 'https://i.ibb.co/4pDNDk1/avatar.png')">
+      <img src="https://i.ibb.co/4pDNDk1/avatar.png">
+      <div class="overlay">
+        <h3>E-commerce</h3>
+      </div>
+    </div>
+<div class="project-card" onclick="openModal('Portfolio Website', 'Modern responsive personal portfolio.', 'https://i.ibb.co/4pDNDk1/avatar.png')">
+      <img src="https://i.ibb.co/4pDNDk1/avatar.png">
+      <div class="overlay">
+        <h3>Portfolio</h3>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MODAL -->
+<div id="projectModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img id="modalImg">
+    <h2 id="modalTitle"></h2>
+    <p id="modalDesc"></p>
+  </div>
+</div>
+
+        <!-- contact me  -->
+    <section id="contact" class="contact reveal">
+        <h2>Contact Me</h2>
+        <p>Email: judeidemudia@gmail.com</p>
+    </section>
+
+            <!-- footer section  -->
+    <footer>
+        <p>© 2026 CyberDev. All rights reserved.</p>
+    </footer>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

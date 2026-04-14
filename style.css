@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  background: #050505;
+  color: #fff;
+}
+        /* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  align-items: center;
+}
+.logo {
+  color: #00ff99;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #00ff99;
+}
+
+        /* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  min-height: 80vh;
+}
+
+.hero-text h1 {
+  font-size: 60px;
+  color: #00ff99;
+}
+.hero-text p {
+  margin: 15px 0;
+  color: #ccc;
+  max-width: 400px;
+}
+.typing{
+  color:#00ff99;
+}
+
+.hero-text button {
+  padding: 12px 25px;
+  border: none;
+  background: #00ff99;
+  color: #000;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-text button:hover {
+  box-shadow: 0 0 15px #00ff99;
+}
+
+        /* Image styling  */
+.hero-image img {
+  width: 280px;
+  border-radius: 50%;
+  border: 5px solid #00ff99;
+  box-shadow: 0 0 30px #00ff99;
+}
+        /* skills section  */
+.skills {
+  padding: 60px;
+  text-align: center;
+}
+
+.skills h2 {
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #0b0b0b;
+  padding: 25px;
+  width: 250px;
+  border-radius: 12px;
+  border: 1px solid #00ff99;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px #00ff99;
+}
+
+.card h3 {
+  color: #00ff99;
+  margin-bottom: 10px;
+}
+
+        /* project section  */
+.projects{
+  padding:80px 60px;
+  text-align:center;
+}
+
+.project-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+  gap:25px;
+  padding-top: 55px;
+}
+
+/* CARD */
+.project-card{
+  position:relative;
+  border-radius:15px;
+  overflow:hidden;
+  cursor:pointer;
+  border:1px solid #00ff99;
+}
+
+.project-card img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  transition:0.4s;
+}
+
+.project-card:hover img{
+  transform:scale(1.1);
+}
+
+        /* overlay */
+.overlay{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  background:rgba(0,0,0,0.7);
+  padding:15px;
+  text-align:center;
+  color:#00ff99;
+  transform:translateY(100%);
+  transition:0.3s;
+}
+
+.project-card:hover .overlay{
+  transform:translateY(0);
+}
+
+        /* modal */
+.modal{
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.9);
+  justify-content:center;
+  align-items:center;
+  z-index:2000;
+}
+
+.modal-content{
+  background:#0a0a0a;
+  padding:20px;
+  border-radius:15px;
+  text-align:center;
+  max-width:500px;
+  width:90%;
+  border:1px solid #00ff99;
+}
+
+.modal-content img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:15px;
+}
+.close{
+  position:absolute;
+  right:20px;
+  top:20px;
+  font-size:25px;
+  cursor:pointer;
+  color:#fff;
+}
+
+        /* contact section  */
+.contact{
+  padding:80px;
+  text-align:center;
+}
+
+        /* footer section  */
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #222;
+  margin-top: 40px;
+}
+
+        /* animation section  */
+.reveal{
+  opacity:0;
+  transform:translateY(50px);
+  transition:all .6s ease;
+}
+
+.reveal.active{
+  opacity:1;
+  transform:translateY(0);
+}
+
+        /* Responsiveness  */
+@media(max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image {
+    margin-top: 30px;
+  }
+
+  .hero-text h1 {
+    font-size: 40px;
+  }
+  .navbar {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+  .navbar ul {
+    padding: 20px;
+  }
+}
